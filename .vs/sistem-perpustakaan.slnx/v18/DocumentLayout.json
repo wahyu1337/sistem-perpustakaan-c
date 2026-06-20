@@ -1,21 +1,13 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "D:\\Github\\repo\\sistem-perpustakaan\\",
+  "WorkspaceRootPath": "D:\\Github\\repo\\sistem-perpustakaan-c\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|d:\\github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|d:\\github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|solutionrelative:sistem-peminjaman-buku\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|d:\\github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|solutionrelative:sistem-peminjaman-buku\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|d:\\github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|solutionrelative:sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|d:\\github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|d:\\github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{185D16A7-DBAC-16F7-540E-398D2C18D38B}|sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj|solutionrelative:sistem-peminjaman-buku\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -26,56 +18,32 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Form1.Designer.cs",
-              "DocumentMoniker": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\Form1.Designer.cs",
-              "RelativeDocumentMoniker": "sistem-peminjaman-buku\\Form1.Designer.cs",
-              "ToolTip": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\Form1.Designer.cs",
-              "RelativeToolTip": "sistem-peminjaman-buku\\Form1.Designer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T15:09:30.91Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "sistem-peminjaman-buku.csproj",
-              "DocumentMoniker": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
-              "RelativeDocumentMoniker": "sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
-              "ToolTip": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
-              "RelativeToolTip": "sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-06-20T15:08:57.576Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
               "Title": "Form1.cs",
-              "DocumentMoniker": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\Form1.cs",
+              "DocumentMoniker": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\Form1.cs",
               "RelativeDocumentMoniker": "sistem-peminjaman-buku\\Form1.cs",
-              "ToolTip": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\Form1.cs",
+              "ToolTip": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\Form1.cs",
               "RelativeToolTip": "sistem-peminjaman-buku\\Form1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAADwvxAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T15:04:16.275Z",
+              "WhenOpened": "2026-06-20T15:43:01.722Z",
+              "IsPinned": true,
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\Form1.cs",
+              "DocumentMoniker": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\Form1.cs",
               "RelativeDocumentMoniker": "sistem-peminjaman-buku\\Form1.cs",
-              "ToolTip": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\Form1.cs [Design]",
+              "ToolTip": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\Form1.cs [Design]",
               "RelativeToolTip": "sistem-peminjaman-buku\\Form1.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-20T14:54:50.947Z",
+              "WhenOpened": "2026-06-20T15:42:08.068Z",
               "EditorCaption": " [Design]"
             }
           ]

@@ -29,15 +29,15 @@
         private void InitializeComponent()
         {
             dataGridView1 = new DataGridView();
-            lblIdBuku = new Label();
-            lblJudulBuku = new Label();
-            lblPenulis = new Label();
             idBuku = new DataGridViewTextBoxColumn();
             JBuku = new DataGridViewTextBoxColumn();
             penulisBuku = new DataGridViewTextBoxColumn();
             penerbitBuku = new DataGridViewTextBoxColumn();
             jenisBuku = new DataGridViewTextBoxColumn();
             stokBuku = new DataGridViewTextBoxColumn();
+            lblIdBuku = new Label();
+            lblJudulBuku = new Label();
+            lblPenulis = new Label();
             lblPenerbit = new Label();
             lblJenisBuku = new Label();
             lblStok = new Label();
@@ -45,10 +45,9 @@
             tbJudulBuku = new TextBox();
             tbPenulis = new TextBox();
             tbPenerbit = new TextBox();
-            textBox1 = new TextBox();
+            tbStok = new TextBox();
             rbFiksi = new RadioButton();
             rbNonFiksi = new RadioButton();
-            btnTambah = new Button();
             btnSimpan = new Button();
             btnUbah = new Button();
             btnHapus = new Button();
@@ -64,33 +63,6 @@
             dataGridView1.Name = "dataGridView1";
             dataGridView1.Size = new Size(660, 197);
             dataGridView1.TabIndex = 0;
-            // 
-            // lblIdBuku
-            // 
-            lblIdBuku.AutoSize = true;
-            lblIdBuku.Location = new Point(41, 223);
-            lblIdBuku.Name = "lblIdBuku";
-            lblIdBuku.Size = new Size(48, 15);
-            lblIdBuku.TabIndex = 1;
-            lblIdBuku.Text = "ID Buku";
-            // 
-            // lblJudulBuku
-            // 
-            lblJudulBuku.AutoSize = true;
-            lblJudulBuku.Location = new Point(41, 252);
-            lblJudulBuku.Name = "lblJudulBuku";
-            lblJudulBuku.Size = new Size(65, 15);
-            lblJudulBuku.TabIndex = 2;
-            lblJudulBuku.Text = "Judul Buku";
-            // 
-            // lblPenulis
-            // 
-            lblPenulis.AutoSize = true;
-            lblPenulis.Location = new Point(41, 281);
-            lblPenulis.Name = "lblPenulis";
-            lblPenulis.Size = new Size(45, 15);
-            lblPenulis.TabIndex = 3;
-            lblPenulis.Text = "Penulis";
             // 
             // idBuku
             // 
@@ -121,6 +93,33 @@
             // 
             stokBuku.HeaderText = "Stok";
             stokBuku.Name = "stokBuku";
+            // 
+            // lblIdBuku
+            // 
+            lblIdBuku.AutoSize = true;
+            lblIdBuku.Location = new Point(41, 223);
+            lblIdBuku.Name = "lblIdBuku";
+            lblIdBuku.Size = new Size(48, 15);
+            lblIdBuku.TabIndex = 1;
+            lblIdBuku.Text = "ID Buku";
+            // 
+            // lblJudulBuku
+            // 
+            lblJudulBuku.AutoSize = true;
+            lblJudulBuku.Location = new Point(41, 252);
+            lblJudulBuku.Name = "lblJudulBuku";
+            lblJudulBuku.Size = new Size(65, 15);
+            lblJudulBuku.TabIndex = 2;
+            lblJudulBuku.Text = "Judul Buku";
+            // 
+            // lblPenulis
+            // 
+            lblPenulis.AutoSize = true;
+            lblPenulis.Location = new Point(41, 281);
+            lblPenulis.Name = "lblPenulis";
+            lblPenulis.Size = new Size(45, 15);
+            lblPenulis.TabIndex = 3;
+            lblPenulis.Text = "Penulis";
             // 
             // lblPenerbit
             // 
@@ -178,12 +177,12 @@
             tbPenerbit.Size = new Size(160, 23);
             tbPenerbit.TabIndex = 10;
             // 
-            // textBox1
+            // tbStok
             // 
-            textBox1.Location = new Point(416, 242);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(132, 23);
-            textBox1.TabIndex = 11;
+            tbStok.Location = new Point(416, 242);
+            tbStok.Name = "tbStok";
+            tbStok.Size = new Size(132, 23);
+            tbStok.TabIndex = 11;
             // 
             // rbFiksi
             // 
@@ -207,41 +206,31 @@
             rbNonFiksi.Text = "Non Fiksi";
             rbNonFiksi.UseVisualStyleBackColor = true;
             // 
-            // btnTambah
-            // 
-            btnTambah.BackColor = Color.Green;
-            btnTambah.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnTambah.ForeColor = Color.White;
-            btnTambah.Location = new Point(41, 367);
-            btnTambah.Name = "btnTambah";
-            btnTambah.Size = new Size(101, 45);
-            btnTambah.TabIndex = 14;
-            btnTambah.Text = "Tambah";
-            btnTambah.UseVisualStyleBackColor = false;
-            // 
             // btnSimpan
             // 
-            btnSimpan.BackColor = Color.FromArgb(0, 0, 192);
+            btnSimpan.BackColor = Color.FromArgb(0, 192, 0);
             btnSimpan.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnSimpan.ForeColor = Color.White;
-            btnSimpan.Location = new Point(255, 367);
+            btnSimpan.Location = new Point(41, 367);
             btnSimpan.Name = "btnSimpan";
             btnSimpan.Size = new Size(101, 45);
             btnSimpan.TabIndex = 15;
             btnSimpan.Text = "Simpan";
             btnSimpan.UseVisualStyleBackColor = false;
+            btnSimpan.Click += btnSimpan_Click;
             // 
             // btnUbah
             // 
-            btnUbah.BackColor = Color.Olive;
+            btnUbah.BackColor = Color.FromArgb(0, 0, 192);
             btnUbah.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnUbah.ForeColor = Color.White;
-            btnUbah.Location = new Point(148, 367);
+            btnUbah.Location = new Point(255, 367);
             btnUbah.Name = "btnUbah";
             btnUbah.Size = new Size(101, 45);
             btnUbah.TabIndex = 16;
             btnUbah.Text = "Ubah";
             btnUbah.UseVisualStyleBackColor = false;
+            btnUbah.Click += btnUbah_Click;
             // 
             // btnHapus
             // 
@@ -257,16 +246,16 @@
             // 
             // btnBatal
             // 
-            btnBatal.BackColor = Color.LightGray;
+            btnBatal.BackColor = Color.Silver;
             btnBatal.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnBatal.ForeColor = Color.DimGray;
-            btnBatal.Location = new Point(555, 367);
+            btnBatal.ForeColor = Color.Black;
+            btnBatal.Location = new Point(148, 367);
             btnBatal.Name = "btnBatal";
             btnBatal.Size = new Size(101, 45);
             btnBatal.TabIndex = 18;
             btnBatal.Text = "Batal";
             btnBatal.UseVisualStyleBackColor = false;
-            btnBatal.Click += button1_Click;
+            btnBatal.Click += btnBatal_Click;
             // 
             // Form1
             // 
@@ -277,10 +266,9 @@
             Controls.Add(btnHapus);
             Controls.Add(btnUbah);
             Controls.Add(btnSimpan);
-            Controls.Add(btnTambah);
             Controls.Add(rbNonFiksi);
             Controls.Add(rbFiksi);
-            Controls.Add(textBox1);
+            Controls.Add(tbStok);
             Controls.Add(tbPenerbit);
             Controls.Add(tbPenulis);
             Controls.Add(tbJudulBuku);
@@ -318,10 +306,9 @@
         private TextBox tbJudulBuku;
         private TextBox tbPenulis;
         private TextBox tbPenerbit;
-        private TextBox textBox1;
+        private TextBox tbStok;
         private RadioButton rbFiksi;
         private RadioButton rbNonFiksi;
-        private Button btnTambah;
         private Button btnSimpan;
         private Button btnUbah;
         private Button btnHapus;

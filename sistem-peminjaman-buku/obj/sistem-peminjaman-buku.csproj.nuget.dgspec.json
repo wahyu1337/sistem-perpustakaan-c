@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj": {}
+    "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj": {}
   },
   "projects": {
-    "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj": {
+    "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
+        "projectUniqueName": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
         "projectName": "sistem-peminjaman-buku",
-        "projectPath": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
+        "projectPath": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
         "packagesPath": "C:\\Users\\GAME\\.nuget\\packages\\",
-        "outputPath": "D:\\Github\\repo\\sistem-perpustakaan\\sistem-peminjaman-buku\\obj\\",
+        "outputPath": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\GAME\\AppData\\Roaming\\NuGet\\NuGet.Config",

@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="sistem-peminjaman-buku/sistem-peminjaman-buku.csproj" />
+  <Properties Name="SolutionProperties">
+    <Property Name="WorkspaceFolder" Value="..\..\..\..\..\sistem-perpustakaan-c" />
+  </Properties>
+</Solution>

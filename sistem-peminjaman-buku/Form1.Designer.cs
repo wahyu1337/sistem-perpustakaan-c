@@ -52,6 +52,7 @@ namespace sistem_peminjaman_buku
             btnUbah = new Button();
             btnHapus = new Button();
             btnBatal = new Button();
+            btnCetakPDF = new Button();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
             // 
@@ -208,10 +209,11 @@ namespace sistem_peminjaman_buku
             // 
             // btnSimpan
             // 
-            btnSimpan.BackColor = Color.FromArgb(0, 192, 0);
+            btnSimpan.BackColor = Color.SeaGreen;
+            btnSimpan.Cursor = Cursors.Hand;
             btnSimpan.FlatAppearance.BorderSize = 0;
             btnSimpan.FlatStyle = FlatStyle.Flat;
-            btnSimpan.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnSimpan.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnSimpan.ForeColor = Color.White;
             btnSimpan.Location = new Point(41, 367);
             btnSimpan.Name = "btnSimpan";
@@ -223,10 +225,11 @@ namespace sistem_peminjaman_buku
             // 
             // btnUbah
             // 
-            btnUbah.BackColor = Color.FromArgb(0, 0, 192);
+            btnUbah.BackColor = Color.RoyalBlue;
+            btnUbah.Cursor = Cursors.Hand;
             btnUbah.FlatAppearance.BorderSize = 0;
             btnUbah.FlatStyle = FlatStyle.Flat;
-            btnUbah.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnUbah.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnUbah.ForeColor = Color.White;
             btnUbah.Location = new Point(255, 367);
             btnUbah.Name = "btnUbah";
@@ -238,10 +241,11 @@ namespace sistem_peminjaman_buku
             // 
             // btnHapus
             // 
-            btnHapus.BackColor = Color.FromArgb(192, 0, 0);
+            btnHapus.BackColor = Color.Crimson;
+            btnHapus.Cursor = Cursors.Hand;
             btnHapus.FlatAppearance.BorderSize = 0;
             btnHapus.FlatStyle = FlatStyle.Flat;
-            btnHapus.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnHapus.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnHapus.ForeColor = Color.White;
             btnHapus.Location = new Point(447, 367);
             btnHapus.Name = "btnHapus";
@@ -253,11 +257,12 @@ namespace sistem_peminjaman_buku
             // 
             // btnBatal
             // 
-            btnBatal.BackColor = Color.Silver;
+            btnBatal.BackColor = Color.LightSlateGray;
+            btnBatal.Cursor = Cursors.Hand;
             btnBatal.FlatAppearance.BorderSize = 0;
             btnBatal.FlatStyle = FlatStyle.Flat;
-            btnBatal.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            btnBatal.ForeColor = Color.Black;
+            btnBatal.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnBatal.ForeColor = Color.White;
             btnBatal.Location = new Point(148, 367);
             btnBatal.Name = "btnBatal";
             btnBatal.Size = new Size(101, 45);
@@ -266,11 +271,28 @@ namespace sistem_peminjaman_buku
             btnBatal.UseVisualStyleBackColor = false;
             btnBatal.Click += btnBatal_Click;
             // 
+            // btnCetakPDF
+            // 
+            btnCetakPDF.BackColor = Color.DarkOrchid;
+            btnCetakPDF.Cursor = Cursors.Hand;
+            btnCetakPDF.FlatAppearance.BorderSize = 0;
+            btnCetakPDF.FlatStyle = FlatStyle.Flat;
+            btnCetakPDF.Font = new Font("Segoe UI Semibold", 11.25F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            btnCetakPDF.ForeColor = Color.White;
+            btnCetakPDF.Location = new Point(554, 367);
+            btnCetakPDF.Name = "btnCetakPDF";
+            btnCetakPDF.Size = new Size(101, 45);
+            btnCetakPDF.TabIndex = 19;
+            btnCetakPDF.Text = "Cetak PDF";
+            btnCetakPDF.UseVisualStyleBackColor = false;
+            btnCetakPDF.Click += btnCetakPDF_Click;
+            // 
             // Form1
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(674, 467);
+            Controls.Add(btnCetakPDF);
             Controls.Add(btnBatal);
             Controls.Add(btnHapus);
             Controls.Add(btnUbah);
@@ -322,5 +344,6 @@ namespace sistem_peminjaman_buku
         private Button btnUbah;
         private Button btnHapus;
         private Button btnBatal;
+        private Button btnCetakPDF;
     }
 }

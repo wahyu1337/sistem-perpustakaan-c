@@ -2,6 +2,13 @@ using System;
 using System.Drawing;
 using System.Windows.Forms;
 using MySql.Data.MySqlClient;
+using QuestPDF.Fluent;
+using QuestPDF.Helpers;
+using QuestPDF.Infrastructure;
+using System.IO;
+using System.Diagnostics;
+using Color = System.Drawing.Color;
+using System.Diagnostics;
 
 namespace sistem_peminjaman_buku
 {
@@ -262,6 +269,118 @@ namespace sistem_peminjaman_buku
             {
                 MessageBox.Show("Pilih data yang ingin dihapus terlebih dahulu.", "Peringatan", MessageBoxButtons.OK, MessageBoxIcon.Warning);
             }
+        }
+
+        private void btnCetakPDF_Click(object sender, EventArgs e)
+        {
+            QuestPDF.Settings.License = LicenseType.Community;
+
+            string filePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.Desktop), "Laporan_Buku.pdf");
+
+            try
+            {
+                Document.Create(container =>
+                {
+                    container.Page(page =>
+                    {
+                        page.Size(PageSizes.A4);
+                        page.Margin(2, Unit.Centimetre);
+                        page.PageColor(Colors.White);
+                        page.DefaultTextStyle(x => x.FontSize(10).FontFamily(Fonts.Arial));
+
+                        page.Header().Element(ComposeHeader);
+                        page.Content().Element(ComposeContent);
+                        page.Footer().Element(ComposeFooter);
+                    });
+                })
+                .GeneratePdf(filePath);
+
+                // Membuka PDF otomatis
+                Process.Start(new ProcessStartInfo(filePath) { UseShellExecute = true });
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Gagal membuat atau membuka PDF:\n" + ex.Message, "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+            }
+        }
+
+        void ComposeHeader(IContainer container)
+        {
+            var titleStyle = TextStyle.Default.FontSize(20).Black().FontColor(Colors.Indigo.Darken3);
+
+            container.Row(row =>
+            {
+                row.RelativeItem().Column(column =>
+                {
+                    column.Item().Text("SISTEM INFORMASI PERPUSTAKAAN").Style(titleStyle);
+                    column.Item().PaddingTop(2).Text(text =>
+                    {
+                        text.Span("Tanggal Cetak: ").SemiBold().FontSize(10).FontColor(Colors.Grey.Darken2);
+                        text.Span($"{DateTime.Now:dd MMMM yyyy HH:mm}").FontSize(10).FontColor(Colors.Grey.Darken2);
+                    });
+                    column.Item().PaddingTop(8).LineHorizontal(1).LineColor(Colors.Indigo.Lighten2);
+                });
+            });
+        }
+
+        void ComposeContent(IContainer container)
+        {
+            container.PaddingVertical(1, Unit.Centimetre).Column(column =>
+            {
+                column.Spacing(8);
+                column.Item().Text("Daftar Buku Terdaftar").FontSize(14).SemiBold().FontColor(Colors.Grey.Darken3);
+
+                column.Item().Table(table =>
+                {
+                    table.ColumnsDefinition(columns =>
+                    {
+                        columns.ConstantColumn(40); // ID
+                        columns.RelativeColumn();   // Judul
+                        columns.RelativeColumn();   // Penulis
+                        columns.RelativeColumn();   // Penerbit
+                        columns.ConstantColumn(80); // Jenis
+                        columns.ConstantColumn(50); // Stok
+                    });
+
+                    table.Header(header =>
+                    {
+                        header.Cell().Background(Colors.Indigo.Lighten1).Padding(5).AlignCenter().Text("ID").SemiBold().FontColor(Colors.White);
+                        header.Cell().Background(Colors.Indigo.Lighten1).Padding(5).AlignLeft().Text("Judul Buku").SemiBold().FontColor(Colors.White);
+                        header.Cell().Background(Colors.Indigo.Lighten1).Padding(5).AlignLeft().Text("Penulis").SemiBold().FontColor(Colors.White);
+                        header.Cell().Background(Colors.Indigo.Lighten1).Padding(5).AlignLeft().Text("Penerbit").SemiBold().FontColor(Colors.White);
+                        header.Cell().Background(Colors.Indigo.Lighten1).Padding(5).AlignCenter().Text("Jenis").SemiBold().FontColor(Colors.White);
+                        header.Cell().Background(Colors.Indigo.Lighten1).Padding(5).AlignCenter().Text("Stok").SemiBold().FontColor(Colors.White);
+                    });
+
+                    uint rowIndex = 1;
+                    foreach (DataGridViewRow row in dataGridView1.Rows)
+                    {
+                        if (row.IsNewRow) continue;
+
+                        var backgroundColor = rowIndex % 2 == 0 ? Colors.Grey.Lighten4 : Colors.White;
+                        
+                        table.Cell().BorderBottom(1).BorderColor(Colors.Grey.Lighten3).Background(backgroundColor).Padding(5).AlignCenter().Text(row.Cells[0].Value?.ToString() ?? "");
+                        table.Cell().BorderBottom(1).BorderColor(Colors.Grey.Lighten3).Background(backgroundColor).Padding(5).AlignLeft().Text(row.Cells[1].Value?.ToString() ?? "");
+                        table.Cell().BorderBottom(1).BorderColor(Colors.Grey.Lighten3).Background(backgroundColor).Padding(5).AlignLeft().Text(row.Cells[2].Value?.ToString() ?? "");
+                        table.Cell().BorderBottom(1).BorderColor(Colors.Grey.Lighten3).Background(backgroundColor).Padding(5).AlignLeft().Text(row.Cells[3].Value?.ToString() ?? "");
+                        table.Cell().BorderBottom(1).BorderColor(Colors.Grey.Lighten3).Background(backgroundColor).Padding(5).AlignCenter().Text(row.Cells[4].Value?.ToString() ?? "");
+                        table.Cell().BorderBottom(1).BorderColor(Colors.Grey.Lighten3).Background(backgroundColor).Padding(5).AlignCenter().Text(row.Cells[5].Value?.ToString() ?? "");
+                        
+                        rowIndex++;
+                    }
+                });
+            });
+        }
+
+        void ComposeFooter(IContainer container)
+        {
+            container.AlignCenter().Text(x =>
+            {
+                x.Span("Halaman ");
+                x.CurrentPageNumber();
+                x.Span(" dari ");
+                x.TotalPages();
+            });
         }
     }
 }

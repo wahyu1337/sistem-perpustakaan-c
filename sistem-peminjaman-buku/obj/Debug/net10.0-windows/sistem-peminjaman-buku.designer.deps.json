@@ -91,6 +91,7 @@
           }
         }
       },
+<<<<<<< HEAD
       "QuestPDF/2026.7.0": {
         "runtime": {
           "lib/net10.0/QuestPDF.dll": {
@@ -181,6 +182,8 @@
           }
         }
       },
+=======
+>>>>>>> 8a01e4711d01bbec20d632d85430c83bd21fa14b
       "ZstdSharp.Port/0.8.6": {
         "runtime": {
           "lib/net9.0/ZstdSharp.dll": {
@@ -234,6 +237,7 @@
       "path": "mysql.data/9.7.0",
       "hashPath": "mysql.data.9.7.0.nupkg.sha512"
     },
+<<<<<<< HEAD
     "QuestPDF/2026.7.0": {
       "type": "package",
       "serviceable": true,
@@ -241,6 +245,8 @@
       "path": "questpdf/2026.7.0",
       "hashPath": "questpdf.2026.7.0.nupkg.sha512"
     },
+=======
+>>>>>>> 8a01e4711d01bbec20d632d85430c83bd21fa14b
     "ZstdSharp.Port/0.8.6": {
       "type": "package",
       "serviceable": true,

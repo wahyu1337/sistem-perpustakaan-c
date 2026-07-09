@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>WinExe</OutputType>
@@ -11,10 +11,7 @@
 
   <ItemGroup>
     <PackageReference Include="MySql.Data" Version="9.7.0" />
-<<<<<<< HEAD
     <PackageReference Include="QuestPDF" Version="2026.7.0" />
-=======
->>>>>>> 8a01e4711d01bbec20d632d85430c83bd21fa14b
   </ItemGroup>
 
 </Project>

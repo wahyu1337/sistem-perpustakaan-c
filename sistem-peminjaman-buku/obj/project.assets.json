@@ -112,7 +112,6 @@
           }
         }
       },
-<<<<<<< HEAD
       "QuestPDF/2026.7.0": {
         "type": "package",
         "compile": {
@@ -195,8 +194,6 @@
           }
         }
       },
-=======
->>>>>>> 8a01e4711d01bbec20d632d85430c83bd21fa14b
       "ZstdSharp.Port/0.8.6": {
         "type": "package",
         "compile": {
@@ -349,7 +346,6 @@
         "runtimes/win-x64/native/krbcc64.dll"
       ]
     },
-<<<<<<< HEAD
     "QuestPDF/2026.7.0": {
       "sha512": "yI/l7rxqYDuZDzRzn60Xl/JvGpc0W47rkRzjkL8KTvBG+2+9qxJLbj7fbnHbQ7l+124LDH95DDlKj/adnEEbtA==",
       "type": "package",
@@ -432,8 +428,6 @@
         "runtimes/win-x86/native/qpdf.dll"
       ]
     },
-=======
->>>>>>> 8a01e4711d01bbec20d632d85430c83bd21fa14b
     "ZstdSharp.Port/0.8.6": {
       "sha512": "iP4jVLQoQmUjMU88g1WObiNr6YKZGvh4aOXn3yOJsHqZsflwRsxZPcIBvNXgjXO3vQKSLctXGLTpcBPLnWPS8A==",
       "type": "package",
@@ -457,16 +451,12 @@
   },
   "projectFileDependencyGroups": {
     "net10.0-windows": [
-<<<<<<< HEAD
       "MySql.Data >= 9.7.0",
       "QuestPDF >= 2026.7.0"
-=======
-      "MySql.Data >= 9.7.0"
->>>>>>> 8a01e4711d01bbec20d632d85430c83bd21fa14b
     ]
   },
   "packageFolders": {
-    "C:\\Users\\HP\\.nuget\\packages\\": {}
+    "C:\\Users\\GAME\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
@@ -474,11 +464,11 @@
       "projectUniqueName": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
       "projectName": "sistem-peminjaman-buku",
       "projectPath": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\sistem-peminjaman-buku.csproj",
-      "packagesPath": "C:\\Users\\HP\\.nuget\\packages\\",
+      "packagesPath": "C:\\Users\\GAME\\.nuget\\packages\\",
       "outputPath": "D:\\Github\\repo\\sistem-perpustakaan-c\\sistem-peminjaman-buku\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\HP\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\GAME\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
@@ -515,13 +505,10 @@
           "MySql.Data": {
             "target": "Package",
             "version": "[9.7.0, )"
-<<<<<<< HEAD
           },
           "QuestPDF": {
             "target": "Package",
             "version": "[2026.7.0, )"
-=======
->>>>>>> 8a01e4711d01bbec20d632d85430c83bd21fa14b
           }
         },
         "imports": [
@@ -543,7 +530,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

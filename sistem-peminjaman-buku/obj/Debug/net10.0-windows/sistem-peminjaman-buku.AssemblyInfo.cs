@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("sistem-peminjaman-buku")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+04d620214d5f3e62ae192e9783197557c52d446a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6e8c7ff01874336bb94cbdd7d8a8b091d07679d")]
 [assembly: System.Reflection.AssemblyProductAttribute("sistem-peminjaman-buku")]
 [assembly: System.Reflection.AssemblyTitleAttribute("sistem-peminjaman-buku")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

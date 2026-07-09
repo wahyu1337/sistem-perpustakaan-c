@@ -47,6 +47,16 @@
         "net10.0-windows": {
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
+          "dependencies": {
+            "MySql.Data": {
+              "target": "Package",
+              "version": "[9.7.0, )"
+            },
+            "QuestPDF": {
+              "target": "Package",
+              "version": "[2026.7.0, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

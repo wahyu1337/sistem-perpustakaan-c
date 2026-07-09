@@ -1,4 +1,4 @@
-﻿namespace sistem_peminjaman_buku
+namespace sistem_peminjaman_buku
 {
     partial class Form1
     {
@@ -209,6 +209,8 @@
             // btnSimpan
             // 
             btnSimpan.BackColor = Color.FromArgb(0, 192, 0);
+            btnSimpan.FlatAppearance.BorderSize = 0;
+            btnSimpan.FlatStyle = FlatStyle.Flat;
             btnSimpan.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnSimpan.ForeColor = Color.White;
             btnSimpan.Location = new Point(41, 367);
@@ -222,6 +224,8 @@
             // btnUbah
             // 
             btnUbah.BackColor = Color.FromArgb(0, 0, 192);
+            btnUbah.FlatAppearance.BorderSize = 0;
+            btnUbah.FlatStyle = FlatStyle.Flat;
             btnUbah.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnUbah.ForeColor = Color.White;
             btnUbah.Location = new Point(255, 367);
@@ -235,6 +239,8 @@
             // btnHapus
             // 
             btnHapus.BackColor = Color.FromArgb(192, 0, 0);
+            btnHapus.FlatAppearance.BorderSize = 0;
+            btnHapus.FlatStyle = FlatStyle.Flat;
             btnHapus.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnHapus.ForeColor = Color.White;
             btnHapus.Location = new Point(447, 367);
@@ -243,10 +249,13 @@
             btnHapus.TabIndex = 17;
             btnHapus.Text = "Hapus";
             btnHapus.UseVisualStyleBackColor = false;
+            btnHapus.Click += btnHapus_Click;
             // 
             // btnBatal
             // 
             btnBatal.BackColor = Color.Silver;
+            btnBatal.FlatAppearance.BorderSize = 0;
+            btnBatal.FlatStyle = FlatStyle.Flat;
             btnBatal.Font = new Font("Segoe UI", 12F, FontStyle.Bold, GraphicsUnit.Point, 0);
             btnBatal.ForeColor = Color.Black;
             btnBatal.Location = new Point(148, 367);
@@ -261,7 +270,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(677, 439);
+            ClientSize = new Size(674, 467);
             Controls.Add(btnBatal);
             Controls.Add(btnHapus);
             Controls.Add(btnUbah);
